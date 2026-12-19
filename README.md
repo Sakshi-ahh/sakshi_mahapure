@@ -1,35 +1,104 @@
-<h1 align="center">Hi 👋, I'm Sakshi Mahapure</h1>
-<h3 align="center">A Third-Year B.Tech CSE (Data Science) Student | Exploring AI/ML, NLP & Full-Stack Development</h3>
+# Hi 👋, I'm Sakshi Mahapure
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=sakshi-ahh&label=Profile%20views&color=0e75b6&style=flat" alt="sakshi-ahh" /> </p>
+### Third-Year B.Tech Computer Science & Data Science Student
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=sakshi-ahh" alt="sakshi-ahh" /></a> </p>
+Exploring **Artificial Intelligence, Machine Learning, Natural Language Processing, and Full-Stack Development.**
 
-- 🔭 I’m currently working on **Blockchain + CNN Based Fake Product Detection**
+- 🎓 Computer Science & Data Science student at Vishwakarma Institute of Technology, Pune.
+- 🌱 Currently learning Data Structures, Algorithms, AI/ML, NLP and Full-Stack Development.
+- 💻 Interested in building practical software and AI-powered applications.
+- 🤝 Open to collaborating on open-source and software development projects.
+- 📚 Continuously improving my problem-solving and development skills.
+- 📫 Reach me at: **sakshi.mahapure24@vit.edu**
 
-- 🌱 I’m currently learning **Data Structures, Algorithms, Artificial Intelligence and Full-Stack Development**
+---
 
-- 👯 I’m looking to collaborate on **Open Source and Software Development Projects**
+## 🌐 Connect With Me
 
-- 🤝 I’m looking for help with **Problem Solving and Advanced Technical Concepts**
-
-- 👨‍💻 All of my projects are available at [https://github.com/Sakshi-ahh?tab=repositories](https://github.com/Sakshi-ahh?tab=repositories)
-
-- 💬 Ask me about **Python, SQL, Machine Learning, NLP and Web Development**
-
-- 📫 How to reach me **sakshi.mahapure24@vit.edu**
-
-<h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://linkedin.com/in/sakshi-mahapure" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="sakshi-mahapure" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/sakshi_1652" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="sakshi_1652" height="30" width="40" /></a>
+  <a href="https://linkedin.com/in/sakshi-mahapure">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/Sakshi-ahh">
+    <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github" alt="GitHub"/>
+  </a>
+  <a href="https://leetcode.com/u/sakshi_1652/">
+    <img src="https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode" alt="LeetCode"/>
+  </a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+---
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=sakshi-ahh&show_icons=true&locale=en&layout=compact" alt="sakshi-ahh" /></p>
+## 🛠️ Languages, Technologies & Tools
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=sakshi-ahh&show_icons=true&locale=en" alt="sakshi-ahh" /></p>
+### Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,js,html,css" alt="Programming languages"/>
+</p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=sakshi-ahh&" alt="sakshi-ahh" /></p>
+### AI / Machine Learning
+<p>
+  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv" alt="AI and ML tools"/>
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
+</p>
+
+### Web Development
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,flask,django" alt="Web development tools"/>
+</p>
+
+### Databases & Developer Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,git,github,vscode,postman,firebase" alt="Databases and developer tools"/>
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+Here are some areas I'm exploring through hands-on projects:
+
+| Project | Description | Technologies |
+|---|---|---|
+| **Counterfeit Product Detection** | Exploring product verification using AI and secure digital records. | Python, CNN, Machine Learning, Blockchain |
+| **Elderly Fall Detection** | Privacy-preserving fall and health anomaly detection using radar data. | Python, IoT, MQTT, Machine Learning |
+| **Campus Connect Hub** | A platform designed to connect students and campus services. | Next.js, Node.js, Express, MongoDB |
+| **QueryMind AI** | Natural language interface for database queries. | Python, NLP, Flask, Gemini API |
+
+🔗 [Explore all my repositories](https://github.com/Sakshi-ahh?tab=repositories)
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Sakshi-ahh&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub statistics"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sakshi-ahh&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
+</p>
+
+## 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Sakshi-ahh&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+</p>
+
+## 📈 Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sakshi-ahh&theme=tokyo-night&hide_border=true" alt="GitHub contribution activity graph"/>
+</p>
+
+---
+
+## 💡 A Little More About Me
+
+- 🔍 Interested in solving real-world problems with technology.
+- 🧠 Practising Data Structures and Algorithms.
+- 🌐 Exploring modern web technologies.
+- 🤖 Learning how AI and Machine Learning can be applied to practical applications.
+
+---
+
+<p align="center">
+  <i>Learning, building, and improving one commit at a time. 🚀</i>
+</p>
